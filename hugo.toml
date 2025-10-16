@@ -1,0 +1,16 @@
+baseURL = 'https://www.sealedera.com/'
+languageCode = 'en-us'
+title = 'Sealed Era'
+
+[markup.goldmark.renderer]
+unsafe = true
+
+[module]
+[[module.imports]]
+path = "github.com/theNewDynamic/gohugo-theme-ananke/v2"
+
+[params]
+background_color_class = "bg-purple"
+body_classes = "avenir bg-near-white"
+featured_image_class = "cover bg-center"
+post_content_classes = "avenir bg-near-white"
